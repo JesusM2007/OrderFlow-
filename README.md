@@ -5,7 +5,7 @@
 **Nombre:** OrderFlow 
 **Tipo de proyecto:** Aplicación web empresarial SaaS
 **Modalidad:** Proyecto personal
-**Desarrollador:** Jesús Adrián González Madrigal
+**Desarrollador:** Jesús González Madrigal
 **Versión del enunciado:** 1.0
 
 ---
