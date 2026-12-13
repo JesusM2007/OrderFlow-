@@ -20,12 +20,10 @@ public sealed class ProductoPresentacion
             throw new ArgumentException("La unidad y el producto deben pertenecer a la misma empresa.", nameof(unidadMedida));
         }
 
-        ArgumentOutOfRangeException.ThrowIfNegative(precioGeneral);
-
         Producto = producto;
         UnidadMedida = unidadMedida;
         Nombre = nombre.Trim();
-        PrecioGeneral = precioGeneral;
+        CambiarPrecioGeneral(precioGeneral);
     }
 
     public void CambiarPrecioGeneral(decimal precioGeneral)
